@@ -1,0 +1,4 @@
+risk_tier,patients,actual_readmitted,avg_risk_score,capture_rate_pct
+Moderate (10-20%),9,0,0.1851014282994952,0.0
+High (20-35%),2777,123,0.3137659083302455,4.43
+Very High (>35%),17085,2140,0.4931847607597789,12.53

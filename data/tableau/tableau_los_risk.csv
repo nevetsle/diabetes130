@@ -1,0 +1,5 @@
+los_tier,tier_lower_bound,encounters,readmitted_count,readmission_rate_pct,avg_medications,avg_lab_procedures
+1-2 days (Short),1,30722,2864,9.32,11.86,35.32
+3-5 days (Medium),3,40867,4720,11.55,15.62,42.91
+6-9 days (Long),6,20202,2727,13.5,19.99,50.14
+10+ days (Extended),10,7562,1003,13.26,23.91,54.38

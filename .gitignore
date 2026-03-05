@@ -1,0 +1,28 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.env
+venv/
+.venv/
+
+# Database files — too large for GitHub, regenerate with phase1_etl.py
+*.db
+*.sqlite
+*.sqlite3
+
+# Raw data — download from UCI repository (see README)
+data/raw/diabetic_data.csv
+
+# Large processed files
+data/processed/diagnoses_clean.csv
+data/tableau/tableau_master.csv
+data/tableau/tableau_risk_scores.csv
+
+# OS
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/
+.idea/

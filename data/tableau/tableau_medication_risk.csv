@@ -1,0 +1,5 @@
+medication_tier,tier_lower_bound,encounters,readmitted_count,readmission_rate_pct,avg_los,avg_lab_procedures
+1-5 medications (Low),1,4940,376,7.61,2.28,34.23
+6-10 medications (Medium),6,20377,1956,9.6,3.03,37.71
+11-15 medications (High),11,28848,3195,11.08,3.83,40.97
+16+ medications (Very High),16,45188,5787,12.81,5.57,47.43
